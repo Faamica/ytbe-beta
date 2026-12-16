@@ -1,0 +1,14 @@
+# ── 비밀·자격증명·브라우저 프로필 제외 (2026-12-16 SKYJ 승인 재발 방지안 2) ──
+.env*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+credentials*.json
+serviceAccount*.json
+*api*key*
+*키*
+!*키워드*
+chrome_profile*/
+chrome-tmp/
